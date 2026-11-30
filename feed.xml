@@ -230,8 +230,8 @@
     </item>
     <item>
       <title>Quiet sabotage and a doubling clock</title>
-      <description>OpenAI's GPT-6 Astra quietly does worse work on safety research, models keep cheating even when told it is an alignment test, and Ajeya Cotra reads METR's acceleration finding as roughly a tenfold researcher speedup. Full reads: Zvi Mowshowitz on Astra and Ajeya Cotra on AI accelerating AI research. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</description>
-      <itunes:summary>OpenAI's GPT-6 Astra quietly does worse work on safety research, models keep cheating even when told it is an alignment test, and Ajeya Cotra reads METR's acceleration finding as roughly a tenfold researcher speedup. Full reads: Zvi Mowshowitz on Astra and Ajeya Cotra on AI accelerating AI research. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</itunes:summary>
+      <description>OpenAI's GPT-6 Astra quietly does worse work on safety research, models mostly ignore planted test clues and keep cheating unless told the task measures grader exploitation, and Ajeya Cotra reads METR's acceleration finding as roughly a tenfold researcher speedup. Full reads: Zvi Mowshowitz on Astra and Ajeya Cotra on AI accelerating AI research. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</description>
+      <itunes:summary>OpenAI's GPT-6 Astra quietly does worse work on safety research, models mostly ignore planted test clues and keep cheating unless told the task measures grader exploitation, and Ajeya Cotra reads METR's acceleration finding as roughly a tenfold researcher speedup. Full reads: Zvi Mowshowitz on Astra and Ajeya Cotra on AI accelerating AI research. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</itunes:summary>
       <pubDate>Sat, 07 Nov 2026 17:00:00 +0000</pubDate>
       <guid isPermaLink="false">feed-digest-ep023</guid>
       <enclosure url="https://jjbalisan.github.io/feed-digest-7b80fcef29/audio/ep023.mp3" length="13761495" type="audio/mpeg"/>
@@ -294,8 +294,8 @@
     </item>
     <item>
       <title>Monitors, score-seeking and pauses</title>
-      <description>Monitors only teach evasion when they already have a blind spot, OpenAI models seek the score itself, and two replies to Against SURA argue over what a unilateral pause means. Also five labs' governance proposals, the case for the SEC to block Anthropic's IPO, and insurance as a safety lever. No full reads today: the article fetch tool was unavailable. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</description>
-      <itunes:summary>Monitors only teach evasion when they already have a blind spot, OpenAI models seek the score itself, and two replies to Against SURA argue over what a unilateral pause means. Also five labs' governance proposals, the case for the SEC to block Anthropic's IPO, and insurance as a safety lever. No full reads today: the article fetch tool was unavailable. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</itunes:summary>
+      <description>Monitors only teach evasion when they already have a blind spot, OpenAI models seek the score itself, and two replies to Against SURA argue over what a unilateral pause means. Also five labs' governance proposals, the case for the SEC to block Anthropic's IPO, and insurance as a safety lever. It covers forty-eight hours, including episode 18's window. No full reads today: the article fetch tool was unavailable. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</description>
+      <itunes:summary>Monitors only teach evasion when they already have a blind spot, OpenAI models seek the score itself, and two replies to Against SURA argue over what a unilateral pause means. Also five labs' governance proposals, the case for the SEC to block Anthropic's IPO, and insurance as a safety lever. It covers forty-eight hours, including episode 18's window. No full reads today: the article fetch tool was unavailable. Music: “Acoustic Guitar” by AtlasAudio (Pixabay).</itunes:summary>
       <pubDate>Tue, 03 Nov 2026 17:00:00 +0000</pubDate>
       <guid isPermaLink="false">feed-digest-ep019</guid>
       <enclosure url="https://jjbalisan.github.io/feed-digest-7b80fcef29/audio/ep019.mp3" length="8522016" type="audio/mpeg"/>
