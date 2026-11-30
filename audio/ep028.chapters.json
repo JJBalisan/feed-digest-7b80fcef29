@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 69,
+      "title": "Fable 5.2 and the system card"
+    },
+    {
+      "startTime": 327,
+      "title": "Eval paranoia"
+    },
+    {
+      "startTime": 498,
+      "title": "Detection and monitoring"
+    },
+    {
+      "startTime": 702,
+      "title": "Security, economics and the movement"
+    },
+    {
+      "startTime": 813,
+      "title": "Now, the full reads"
+    },
+    {
+      "startTime": 829,
+      "title": "Full read: Fable 5.2 is very paranoid"
+    },
+    {
+      "startTime": 1193,
+      "title": "Full read: Eval awareness versus paranoia"
+    }
+  ]
+}
