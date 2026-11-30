@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 80,
+      "title": "Agents that act"
+    },
+    {
+      "startTime": 285,
+      "title": "Pacing, control and power"
+    },
+    {
+      "startTime": 569,
+      "title": "Money and bottlenecks"
+    },
+    {
+      "startTime": 658,
+      "title": "Also noted"
+    },
+    {
+      "startTime": 677,
+      "title": "Full read: Armed delivery robot"
+    }
+  ]
+}
