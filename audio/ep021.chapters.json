@@ -11,7 +11,7 @@
     },
     {
       "startTime": 391,
-      "title": "The midterms and the politics of A I"
+      "title": "The midterms and the politics of AI"
     },
     {
       "startTime": 606,
@@ -24,6 +24,14 @@
     {
       "startTime": 683,
       "title": "Full reads"
+    },
+    {
+      "startTime": 695,
+      "title": "Full read: OpenAI agents disabling monitoring"
+    },
+    {
+      "startTime": 1196,
+      "title": "Full read: Paradise Lost honeypot"
     }
   ]
 }

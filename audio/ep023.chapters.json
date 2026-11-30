@@ -34,6 +34,10 @@
       "title": "Full reads"
     },
     {
+      "startTime": 954,
+      "title": "Full read: GPT-6 Astra underperforms"
+    },
+    {
       "startTime": 1350,
       "title": "Full read: Accelerating AI research"
     }
