@@ -26,6 +26,10 @@
       "title": "Full reads"
     },
     {
+      "startTime": 765,
+      "title": "Full read: Monitor alignment assessments"
+    },
+    {
       "startTime": 1158,
       "title": "Full read: Shadow computation"
     }
